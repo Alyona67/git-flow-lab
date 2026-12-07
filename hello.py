@@ -1,1 +1,1 @@
-print("Hello from feature branch!") # Release 1.0
+print("Hello from feature branch!") 
